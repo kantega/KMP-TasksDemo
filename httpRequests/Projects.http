@@ -1,0 +1,26 @@
+### GET request to example server
+POST http://localhost:8080/api/project
+Content-Type: application/json
+
+{
+  "name": "Create demo website",
+  "description": "Setup website for project demo"
+}
+
+###
+
+GET http://localhost:8080/api/project
+
+###
+
+GET http://localhost:8080/api/project/86097acd-12d3-487a-8493-a88e4090a399
+
+###
+
+GET http://localhost:8080/api/project/86097acd-12d3-487a-8493-a88e4090a399/tasks
+
+###
+POST http://localhost:8080/api/project/86097acd-12d3-487a-8493-a88e4090a399/tasks
+Content-Type: application/json
+
+{"title":"sdf","deadline":"2026-07-16T09:55"}

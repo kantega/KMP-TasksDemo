@@ -1,0 +1,14 @@
+{
+  "name": "TasksDemo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "app/tasksdemo",
+    "app/sharedLogic/build/dist/js/developmentLibrary"
+  ],
+  "scripts": {
+    "build:shared": "./gradlew :app:sharedLogic:jsBrowserDevelopmentLibraryDistribution",
+    "build": "npm run build:shared && npm run build -w tasksdemo",
+    "start": "npm run build:shared && npm run dev -w tasksdemo"
+  }
+}
